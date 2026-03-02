@@ -1,0 +1,7 @@
+{
+  "name": "ai-landing",
+  "private": true,
+  "scripts": {
+    "start": "npx --yes serve -p 8000"
+  }
+}
